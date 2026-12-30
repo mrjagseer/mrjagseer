@@ -173,7 +173,6 @@ A **multi-tenant SaaS platform** designed for immigration consultants.
 ## 🤝 Connect With Me
 
 - 🔗 LinkedIn: https://www.linkedin.com/in/jagseer-singh-developer/
-- 📧 Email: singhjagseer11@gmail.com
 
 ---
 
